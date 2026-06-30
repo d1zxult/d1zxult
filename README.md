@@ -5,7 +5,7 @@
 def get_personal_info():
 
     personal_info_list = {
-        "age": 20,
+        "age": 21,
         "sex": "Male",
         "name": "Артём",
         "surname": "Васин",
